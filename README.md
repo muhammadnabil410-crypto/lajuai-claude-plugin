@@ -33,7 +33,9 @@ Di Claude versi web atau desktop, plugin tidak diperlukan.
 
 **1. Sambungkan akun LajuAI**
 
-Settings > Connectors > Add custom connector > isi `https://mcp.lajuai.id/mcp` > login dengan akun LajuAI Anda.
+Customize > Connectors > + Add > Add custom connector > isi `https://mcp.lajuai.id/mcp` > Authentication: **Sign in now** > Connect > login dengan akun **pemilik** LajuAI > Allow.
+
+Syarat: paket LajuAI dengan akses API. Panduan lengkap dan solusi masalah: https://docs.lajuai.id/integrations/connect-ai-clients/
 
 **2. (Disarankan) Pasang panduan LajuAI**
 

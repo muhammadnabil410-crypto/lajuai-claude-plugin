@@ -183,16 +183,17 @@
         <ol class="steps">
           <li>
             <h3>Buka pengaturan Connectors</h3>
-            <p>Di <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> atau aplikasi Claude desktop: klik nama Anda di kiri bawah, lalu <b>Settings → Connectors → Add custom connector</b>.</p>
+            <p>Di <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> atau aplikasi Claude desktop: buka <b>Customize → Connectors</b>, klik <b>+ Add</b>, lalu <b>Add custom connector</b>.</p>
           </li>
           <li>
             <h3>Isi alamat LajuAI</h3>
-            <p>Nama: <b>LajuAI</b>. URL:</p>
+            <p>Nama: <b>LajuAI</b>. URL (klik <b>Continue</b> setelah mengisi):</p>
             <div class="code">https://mcp.lajuai.id/mcp<button class="copy">Salin</button></div>
+            <p>Biarkan <b>Authentication</b> di <b>Sign in now</b>, lalu klik <b>Add</b>. Jangan pilih “No sign-in”.</p>
           </li>
           <li>
             <h3>Login dengan akun LajuAI</h3>
-            <p>Klik <b>Connect</b>, masuk dengan akun LajuAI Anda, lalu izinkan akses. Tidak perlu API key.</p>
+            <p>Klik <b>Connect</b>. Halaman login LajuAI terbuka: masuk dengan <b>akun pemilik</b>, lalu klik <b>Allow</b>. Tidak perlu API key.</p>
           </li>
           <li>
             <h3>Pasang panduan LajuAI <span style="font-weight:500;color:var(--ink-2)">(disarankan)</span></h3>
@@ -204,7 +205,7 @@
             <p>Mulai chat baru dan ketik: <i>“Tampilkan agen AI LajuAI saya.”</i></p>
           </li>
         </ol>
-        <p class="note">Fitur custom connector dan Skills bisa berbeda di tiap paket Claude. Untuk akun Claude Team atau Enterprise, biasanya admin organisasi yang menambahkan connector.</p>
+        <p class="note"><b>Syarat:</b> paket LajuAI dengan akses API, dan login sebagai <b>pemilik akun</b> (bukan anggota tim). Akun Claude gratis bisa menambahkan satu custom connector. Halaman login berlaku 10 menit; kalau muncul “Connection issue”, izinkan pop-up lalu klik <b>Reconnect</b>.</p>
       </div>
 
       <!-- CODE -->
@@ -255,7 +256,7 @@
             <p>Mulai chat baru, aktifkan connector LajuAI, lalu ketik: <i>“Tampilkan agen AI LajuAI saya.”</i></p>
           </li>
         </ol>
-        <p class="note">Custom connector di ChatGPT biasanya tersedia di paket berbayar, dan kadang perlu menyalakan developer mode dulu. Letak menunya bisa berubah sewaktu-waktu.</p>
+        <p class="note"><b>Syarat:</b> paket LajuAI dengan akses API, dan login sebagai pemilik akun. Custom connector di ChatGPT biasanya tersedia di paket berbayar dan kadang perlu menyalakan developer mode dulu.</p>
       </div>
 
       <!-- CODEX -->
@@ -331,7 +332,9 @@ bearer_token_env_var = "LAJUAI_API_KEY"<button class="copy">Salin</button></div>
       <details><summary>Apakah Claude bisa membalas WhatsApp pelanggan?</summary>
         <p>Bisa, saat Anda menyuruhnya, lewat nomor yang sudah tersambung di LajuAI. Claude menunjukkan isi pesan dan menunggu persetujuan Anda dulu. Aturan WhatsApp tetap berlaku: di luar 24 jam sejak pelanggan terakhir chat, harus memakai template yang disetujui Meta.</p></details>
       <details><summary>Berapa biayanya?</summary>
-        <p><!-- TODO: konfirmasi kebijakan biaya LajuAI --> Integrasinya tanpa biaya tambahan dari LajuAI. Anda tetap memakai kredit LajuAI seperti biasa, dan memerlukan akun Claude atau ChatGPT. Fitur custom connector bisa memerlukan paket berbayar di Claude maupun ChatGPT.</p></details>
+        <p>Menyambungkan dan memakai alat LajuAI tidak memakai kredit. Yang memakai kredit hanya aksinya seperti biasa, misalnya balasan AI atau pesan yang terkirim. Anda memerlukan paket LajuAI dengan akses API, dan akun Claude atau ChatGPT. Fitur custom connector bisa memerlukan paket berbayar di Claude maupun ChatGPT.</p></details>
+      <details><summary>Tidak bisa tersambung, kenapa?</summary>
+        <p>Penyebab paling umum: (1) paket LajuAI belum termasuk akses API; (2) login memakai akun anggota tim, bukan pemilik; (3) pop-up login diblokir browser, klik Reconnect; (4) halaman login kedaluwarsa setelah 10 menit, ulangi dari awal; (5) connector ditambahkan dengan “No sign-in”, hapus lalu tambahkan lagi dengan “Sign in now”. Panduan lengkap: <a href="https://docs.lajuai.id/integrations/connect-ai-clients/" target="_blank" rel="noopener">docs.lajuai.id</a>.</p></details>
       <details><summary>Bisa pakai ChatGPT atau Codex?</summary>
         <p>Bisa. LajuAI memakai standar MCP, jadi ChatGPT, Codex, dan aplikasi AI lain yang mendukung MCP bisa tersambung ke akun yang sama. Lihat tab ChatGPT dan Codex di bagian Cara menghubungkan.</p></details>
       <details><summary>Bedanya Claude web dan Claude Code?</summary>
