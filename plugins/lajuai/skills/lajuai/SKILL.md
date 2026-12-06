@@ -5,7 +5,7 @@ description: Cara kerja LajuAI dan cara mengelola akun LajuAI lewat tool MCP-nya
 
 # LajuAI
 
-LajuAI adalah platform admin AI untuk bisnis. Agen AI membalas pelanggan di WhatsApp, Instagram, Facebook Messenger, Telegram, email, live chat website, dan channel lain, dan semua percakapan masuk ke satu inbox. Server MCP `lajuai` dalam plugin ini membuka akun pengguna sendiri sebagai tool, dengan API key milik pengguna.
+LajuAI adalah platform admin AI untuk bisnis. Agen AI membalas pelanggan di WhatsApp, Instagram, Facebook Messenger, Telegram, email, live chat website, dan channel lain, dan semua percakapan masuk ke satu inbox. Server MCP `lajuai` membuka akun pengguna sendiri sebagai tool: lewat API key di plugin Claude Code, atau lewat login akun LajuAI di connector Claude web dan desktop.
 
 Pengguna plugin ini umumnya pemilik usaha atau admin di Indonesia. Balas dalam Bahasa Indonesia yang jelas dan santai, kecuali pengguna memakai bahasa lain. Hindari istilah teknis kalau ada kata sehari-hari yang lebih mudah dipahami.
 
@@ -121,7 +121,7 @@ Aturan kerja:
 - Baca dulu sebelum mengubah. Ambil datanya, jelaskan apa yang akan berubah, baru ubah.
 - Perubahan agen lewat draf, tunjukkan perubahannya, terbitkan setelah disetujui.
 - Pengiriman massal di WhatsApp adalah penyebab utama nomor diblokir, dan blokir dari WhatsApp tidak bisa dibatalkan. Pesan pembuka yang sama ke orang asing, broadcast ke list lama, dan kirim malam hari adalah pola berisiko. Mulai kecil, dan baca panduan pengiriman aman (`docs_search "scaling whatsapp outreach"`) sebelum membantu volume besar.
-- Jangan pernah meminta, menampilkan, atau menyimpan API key. Key tersimpan di pengaturan plugin.
+- Jangan pernah meminta, menampilkan, atau menyimpan API key. Akses sudah diatur di pengaturan plugin atau connector.
 - Perubahan massal satu langkah dulu. Lakukan satu, cek hasilnya, baru sisanya.
 
 ## 6. Pekerjaan yang selesai belakangan

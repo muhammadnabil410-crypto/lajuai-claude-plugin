@@ -29,9 +29,19 @@ Cek koneksinya: ketik `/mcp` dan pastikan server `lajuai` tersambung, lalu coba 
 
 ## Tidak memakai Claude Code?
 
-Di Claude versi web atau desktop, plugin tidak diperlukan:
+Di Claude versi web atau desktop, plugin tidak diperlukan.
+
+**1. Sambungkan akun LajuAI**
 
 Settings > Connectors > Add custom connector > isi `https://mcp.lajuai.id/mcp` > login dengan akun LajuAI Anda.
+
+**2. (Disarankan) Pasang panduan LajuAI**
+
+Supaya Claude paham cara kerja LajuAI seperti di Claude Code:
+
+1. Unduh [lajuai-skill.zip](https://github.com/muhammadnabil410-crypto/lajuai-claude-plugin/raw/main/dist/lajuai-skill.zip).
+2. Di claude.ai buka Settings > Capabilities > Skills > Upload skill, lalu pilih file zip tadi.
+3. Pastikan skill `lajuai` dalam keadaan aktif.
 
 ## Contoh perintah
 
