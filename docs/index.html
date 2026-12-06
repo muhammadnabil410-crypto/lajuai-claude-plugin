@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LajuAI × Claude: Atur admin AI Anda cukup dengan mengobrol</title>
-<meta name="description" content="Hubungkan akun LajuAI ke Claude. Cek chat, tambah FAQ, perbaiki jawaban AI, dan siapkan broadcast cukup dengan bahasa sehari-hari.">
+<title>LajuAI × Claude &amp; ChatGPT: Atur admin AI Anda cukup dengan mengobrol</title>
+<meta name="description" content="Hubungkan akun LajuAI ke Claude atau ChatGPT. Cek chat, tambah FAQ, perbaiki jawaban AI, dan siapkan broadcast cukup dengan bahasa sehari-hari.">
 <style>
   :root{
     --bg:#ffffff; --bg-soft:#f6f7f5; --ink:#15201a; --ink-2:#4a5650; --line:#e3e7e4;
@@ -115,7 +115,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#">Laju<span>AI</span> × Claude</a>
+    <a class="logo" href="#">Laju<span>AI</span> × Claude &amp; ChatGPT</a>
     <nav>
       <a href="#fitur">Fitur</a>
       <a href="#pasang">Cara pasang</a>
@@ -130,9 +130,9 @@
   <!-- HERO -->
   <section class="hero" style="border-top:0">
     <div class="wrap">
-      <span class="pill">Baru · Integrasi resmi LajuAI untuk Claude</span>
+      <span class="pill">Baru · Integrasi resmi LajuAI untuk Claude &amp; ChatGPT</span>
       <h1>Atur admin AI Anda <em>cukup dengan mengobrol</em></h1>
-      <p class="lead">Hubungkan akun LajuAI ke Claude. Cek chat yang belum dibalas, tambah FAQ, perbaiki jawaban AI, dan siapkan broadcast. Semuanya pakai bahasa sehari-hari, tanpa buka banyak menu.</p>
+      <p class="lead">Hubungkan akun LajuAI ke Claude atau ChatGPT. Cek chat yang belum dibalas, tambah FAQ, perbaiki jawaban AI, dan siapkan broadcast. Semuanya pakai bahasa sehari-hari, tanpa buka banyak menu.</p>
       <div class="cta">
         <a class="btn primary" href="#pasang">Mulai sekarang</a>
         <a class="btn ghost" href="#contoh">Lihat contoh perintah</a>
@@ -153,7 +153,7 @@
   <section id="fitur" class="soft">
     <div class="wrap">
       <h2>Satu asisten untuk semua urusan admin</h2>
-      <p class="sub">Claude bekerja langsung di akun LajuAI Anda, seperti punya admin tambahan yang paham seluruh pengaturan.</p>
+      <p class="sub">Asisten AI Anda bekerja langsung di akun LajuAI, seperti punya admin tambahan yang paham seluruh pengaturan.</p>
       <div class="grid">
         <div class="card"><div class="ico">💬</div><h3>Pantau chat</h3><p>Lihat chat yang belum dibalas, ringkas percakapan panjang, dan balas pelanggan dari satu tempat.</p></div>
         <div class="card"><div class="ico">📚</div><h3>Rawat FAQ & pengetahuan</h3><p>Tambah atau ubah FAQ, impor isi website dan PDF, rapikan jawaban yang dobel.</p></div>
@@ -169,11 +169,13 @@
   <section id="pasang">
     <div class="wrap">
       <h2>Cara menghubungkan</h2>
-      <p class="sub">Pilih sesuai Claude yang Anda pakai. Hanya butuh beberapa menit.</p>
+      <p class="sub">Pilih sesuai asisten AI yang Anda pakai. Hanya butuh beberapa menit.</p>
 
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" aria-selected="true" aria-controls="p-web" id="t-web">Claude web & desktop</button>
         <button class="tab" role="tab" aria-selected="false" aria-controls="p-code" id="t-code">Claude Code (terminal)</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-gpt" id="t-gpt">ChatGPT</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-codex" id="t-codex">Codex</button>
       </div>
 
       <!-- WEB -->
@@ -230,6 +232,58 @@
           </li>
         </ol>
       </div>
+
+      <!-- CHATGPT -->
+      <div class="panel" id="p-gpt" role="tabpanel" aria-labelledby="t-gpt" hidden>
+        <ol class="steps">
+          <li>
+            <h3>Buka pengaturan connector ChatGPT</h3>
+            <p>Di <a href="https://chatgpt.com" target="_blank" rel="noopener">chatgpt.com</a>: buka <b>Settings → Connectors</b>, lalu buat <b>custom connector</b> baru.</p>
+          </li>
+          <li>
+            <h3>Isi alamat LajuAI</h3>
+            <p>Nama: <b>LajuAI</b>. URL:</p>
+            <div class="code">https://mcp.lajuai.id/mcp<button class="copy">Salin</button></div>
+            <p>Pilih autentikasi <b>OAuth</b>.</p>
+          </li>
+          <li>
+            <h3>Login dengan akun LajuAI</h3>
+            <p>Jendela login LajuAI akan terbuka. Masuk, lalu klik <b>Allow</b>. Hanya pemilik akun LajuAI yang bisa mengizinkan.</p>
+          </li>
+          <li>
+            <h3>Coba!</h3>
+            <p>Mulai chat baru, aktifkan connector LajuAI, lalu ketik: <i>“Tampilkan agen AI LajuAI saya.”</i></p>
+          </li>
+        </ol>
+        <p class="note">Custom connector di ChatGPT biasanya tersedia di paket berbayar, dan kadang perlu menyalakan developer mode dulu. Letak menunya bisa berubah sewaktu-waktu.</p>
+      </div>
+
+      <!-- CODEX -->
+      <div class="panel" id="p-codex" role="tabpanel" aria-labelledby="t-codex" hidden>
+        <ol class="steps">
+          <li>
+            <h3>Siapkan API key</h3>
+            <p>Di <a href="https://app.lajuai.id" target="_blank" rel="noopener">app.lajuai.id</a>: <b>Settings → Integrations → API Key</b>.</p>
+          </li>
+          <li>
+            <h3>Simpan API key di komputer Anda</h3>
+            <p>Tambahkan baris ini ke file profil terminal (misalnya <code>~/.zshrc</code>), ganti dengan key Anda:</p>
+            <div class="code">export LAJUAI_API_KEY="key-anda-di-sini"<button class="copy">Salin</button></div>
+          </li>
+          <li>
+            <h3>Daftarkan server LajuAI di Codex</h3>
+            <p>Tambahkan ke file <code>~/.codex/config.toml</code>:</p>
+            <div class="code">[mcp_servers.lajuai]
+url = "https://mcp.lajuai.id/mcp"
+bearer_token_env_var = "LAJUAI_API_KEY"<button class="copy">Salin</button></div>
+          </li>
+          <li>
+            <h3>Coba!</h3>
+            <p>Buka terminal baru, jalankan <code>codex</code>, lalu ketik: <i>“Tampilkan agen AI LajuAI saya.”</i></p>
+          </li>
+        </ol>
+        <p class="note">Cursor dan aplikasi MCP lain memakai cara yang sama: server HTTP ke <code>https://mcp.lajuai.id/mcp</code> dengan API key di header <code>X-API-Key</code>.</p>
+      </div>
     </div>
   </section>
 
@@ -237,7 +291,7 @@
   <section id="contoh" class="soft">
     <div class="wrap">
       <h2>Contoh perintah siap pakai</h2>
-      <p class="sub">Salin, tempel ke Claude, dan sesuaikan dengan bisnis Anda.</p>
+      <p class="sub">Salin, tempel ke Claude atau ChatGPT, dan sesuaikan dengan bisnis Anda.</p>
       <div class="prompts">
         <div class="prompt"><div><span class="tag">Harian</span><q>Cek chat hari ini yang belum dibalas AI, dan jelaskan kenapa.</q></div><button>Salin</button></div>
         <div class="prompt"><div><span class="tag">Kualitas</span><q>Baca 10 percakapan terakhir, lalu sarankan perbaikan instruksi agen AI saya.</q></div><button>Salin</button></div>
@@ -256,7 +310,7 @@
     <div class="wrap two">
       <div>
         <h2>Anda tetap memegang kendali</h2>
-        <p class="sub" style="margin-bottom:0">Claude bekerja seperti admin yang selalu minta izin sebelum melakukan hal penting.</p>
+        <p class="sub" style="margin-bottom:0">Asisten AI bekerja seperti admin yang selalu minta izin sebelum melakukan hal penting.</p>
       </div>
       <ul class="check">
         <li><b>Minta persetujuan dulu</b> sebelum mengirim pesan ke pelanggan, menjalankan broadcast, atau menghapus data.</li>
@@ -277,13 +331,15 @@
       <details><summary>Apakah Claude bisa membalas WhatsApp pelanggan?</summary>
         <p>Bisa, saat Anda menyuruhnya, lewat nomor yang sudah tersambung di LajuAI. Claude menunjukkan isi pesan dan menunggu persetujuan Anda dulu. Aturan WhatsApp tetap berlaku: di luar 24 jam sejak pelanggan terakhir chat, harus memakai template yang disetujui Meta.</p></details>
       <details><summary>Berapa biayanya?</summary>
-        <p><!-- TODO: konfirmasi kebijakan biaya LajuAI --> Integrasinya tanpa biaya tambahan dari LajuAI. Anda tetap memakai kredit LajuAI seperti biasa, dan memerlukan akun Claude. Beberapa fitur seperti custom connector bisa memerlukan paket Claude berbayar.</p></details>
+        <p><!-- TODO: konfirmasi kebijakan biaya LajuAI --> Integrasinya tanpa biaya tambahan dari LajuAI. Anda tetap memakai kredit LajuAI seperti biasa, dan memerlukan akun Claude atau ChatGPT. Fitur custom connector bisa memerlukan paket berbayar di Claude maupun ChatGPT.</p></details>
+      <details><summary>Bisa pakai ChatGPT atau Codex?</summary>
+        <p>Bisa. LajuAI memakai standar MCP, jadi ChatGPT, Codex, dan aplikasi AI lain yang mendukung MCP bisa tersambung ke akun yang sama. Lihat tab ChatGPT dan Codex di bagian Cara menghubungkan.</p></details>
       <details><summary>Bedanya Claude web dan Claude Code?</summary>
         <p>Keduanya bisa mengatur akun LajuAI yang sama. Claude web dan desktop paling mudah untuk pemilik usaha, cukup login. Claude Code berjalan di terminal dan cocok untuk tim teknis, misalnya untuk mengimpor file langsung dari komputer.</p></details>
       <details><summary>Apakah menyambungkan WhatsApp atau Instagram bisa lewat Claude?</summary>
         <p>Claude bisa memulai prosesnya, tapi langkah seperti scan QR code di HP atau login ke Meta tetap Anda lakukan sendiri lewat link yang diberikan.</p></details>
       <details><summary>Bagaimana cara memutus akses?</summary>
-        <p>Di Claude web: Settings → Connectors → LajuAI → Disconnect. Di Claude Code: hapus atau ganti API key di app.lajuai.id.</p></details>
+        <p>Di Claude web: Settings → Connectors → LajuAI → Disconnect. Di ChatGPT dan semua aplikasi lain: buka app.lajuai.id → Settings → Integrations → API Key, lalu cabut key milik aplikasi itu.</p></details>
     </div>
   </section>
 
@@ -291,7 +347,7 @@
   <section class="final">
     <div class="wrap">
       <h2>Siap punya admin tambahan?</h2>
-      <p class="sub" style="margin:0 auto 26px">Hubungkan LajuAI ke Claude hari ini dan rasakan bedanya.</p>
+      <p class="sub" style="margin:0 auto 26px">Hubungkan LajuAI ke Claude atau ChatGPT hari ini dan rasakan bedanya.</p>
       <div class="cta">
         <a class="btn primary" href="#pasang">Hubungkan sekarang</a>
         <a class="btn ghost" href="https://docs.lajuai.id" target="_blank" rel="noopener">Panduan lengkap</a>
