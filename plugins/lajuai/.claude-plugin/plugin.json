@@ -1,0 +1,22 @@
+{
+  "name": "lajuai",
+  "version": "1.0.0",
+  "description": "Atur akun LajuAI Anda dari Claude: agen AI, FAQ dan basis pengetahuan, channel WhatsApp dan Instagram, kontak, broadcast, template WhatsApp, janji temu, deal, dan tugas, dengan panduan bantuan LajuAI yang selalu terbaru.",
+  "author": {
+    "name": "LajuAI",
+    "url": "https://app.lajuai.id"
+  },
+  "homepage": "https://docs.lajuai.id",
+  "repository": "https://github.com/muhammadnabil410-crypto/lajuai-claude-plugin",
+  "license": "MIT",
+  "keywords": ["lajuai", "whatsapp", "instagram", "admin-ai", "customer-service", "crm", "mcp", "indonesia"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "API key LajuAI",
+      "description": "API key akun LajuAI Anda, dari Settings > Integrations > API Key di app.lajuai.id. Disimpan di keychain komputer Anda dan hanya dikirim ke server MCP LajuAI.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

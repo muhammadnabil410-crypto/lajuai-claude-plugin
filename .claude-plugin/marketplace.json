@@ -1,0 +1,16 @@
+{
+  "name": "lajuai",
+  "description": "Plugin Claude resmi dari LajuAI: kelola admin AI, chat, kontak, dan broadcast bisnis Anda langsung lewat Claude.",
+  "owner": {
+    "name": "LajuAI",
+    "url": "https://app.lajuai.id"
+  },
+  "plugins": [
+    {
+      "name": "lajuai",
+      "source": "./plugins/lajuai",
+      "description": "Atur akun LajuAI Anda dari Claude: agen AI, FAQ dan basis pengetahuan, channel WhatsApp dan Instagram, kontak, broadcast, template WhatsApp, janji temu, deal, dan tugas, dengan panduan bantuan LajuAI yang selalu terbaru.",
+      "category": "productivity"
+    }
+  ]
+}

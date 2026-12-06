@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lajuai": {
+      "type": "http",
+      "url": "https://mcp.lajuai.id/mcp",
+      "headers": {
+        "X-API-Key": "${user_config.api_key}"
+      }
+    }
+  }
+}
